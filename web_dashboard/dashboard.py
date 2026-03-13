@@ -1,9 +1,9 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
-from camera.multi_camera import MultiCameraManager
-from alerting.alert_manager import alert_manager
-from vision.scene_memory import memory
+from ..camera.multi_camera import MultiCameraManager
+from ..alerting.alert_manager import alert_manager
+from ..vision.scene_memory import memory
 import json
 
 app = FastAPI(title="AI Vision Assistant Dashboard")

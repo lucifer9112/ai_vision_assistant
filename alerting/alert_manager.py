@@ -2,7 +2,8 @@ import smtplib
 from email.mime.text import MIMEText
 import requests
 import json
-from config import ALERT_EMAIL, ALERT_PHONE, TWILIO_SID, TWILIO_TOKEN
+import time
+from ..config import ALERT_EMAIL, ALERT_PHONE, TWILIO_SID, TWILIO_TOKEN
 
 class AlertManager:
     def __init__(self):

@@ -1,4 +1,4 @@
-from audio.text_to_speech import speak_text
+from .text_to_speech import speak_text
 
 def speak(text):
 

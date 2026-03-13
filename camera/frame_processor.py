@@ -1,14 +1,14 @@
-from vision.scene_description import describe_scene
-from models.object_detector import detect_objects
-from models.face_recognizer import recognize_faces
-from models.emotion_model import detect_emotion
-from vision.suspicious_activity import detect_suspicious
-from vision.behavior_analysis import analyze_behavior
-from models.weapon_fight_detector import detect_weapons_and_fights
-from audio.voice_output import speak
-from vision.scene_memory import store_scene
-from alerting.alert_manager import send_alert
-from utils.fast_pipeline import FastVisionPipeline
+from ..vision.scene_description import describe_scene
+from ..models.object_detector import detect_objects
+from ..models.face_recognizer import recognize_faces
+from ..models.emotion_model import detect_emotion
+from ..vision.suspicious_activity import detect_suspicious
+from ..vision.behavior_analysis import analyze_behavior
+from ..models.weapon_fight_detector import detect_weapons_and_fights
+from ..audio.voice_output import speak
+from ..vision.scene_memory import store_scene
+from ..alerting.alert_manager import send_alert
+from ..utils.fast_pipeline import FastVisionPipeline
 
 # Initialize fast pipeline
 fast_pipeline = FastVisionPipeline()

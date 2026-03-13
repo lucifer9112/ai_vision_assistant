@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
-from models.object_detector import detect_objects
-from audio.voice_output import speak
+from ..models.object_detector import detect_objects
+from ..audio.voice_output import speak
 import threading
 import time
 

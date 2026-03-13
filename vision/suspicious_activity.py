@@ -1,4 +1,4 @@
-from models.weapon_fight_detector import detect_weapons_and_fights
+from ..models.weapon_fight_detector import detect_weapons_and_fights
 
 def detect_suspicious(objects):
     """Enhanced suspicious activity detection including weapons and fights"""

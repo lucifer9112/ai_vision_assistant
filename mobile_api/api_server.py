@@ -1,7 +1,7 @@
 from fastapi import FastAPI, UploadFile
 import cv2
 import numpy as np
-from camera.frame_processor import process_frame
+from ..camera.frame_processor import process_frame
 import uvicorn
 
 app = FastAPI()

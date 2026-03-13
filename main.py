@@ -1,4 +1,9 @@
 import sys
+import os
+
+# Add parent directory to path for imports
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from camera.camera_stream import start_camera
 from camera.frame_processor import process_frame
 from camera.multi_camera import start_multi_camera_system

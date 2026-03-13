@@ -1,5 +1,5 @@
 import cv2
-from config import FRAME_SKIP
+from ..config import FRAME_SKIP
 
 def start_camera(callback):
     cap = cv2.VideoCapture(0)

@@ -1,4 +1,4 @@
-from models.vision_model import ask_pixtral
+from ..models.vision_model import ask_pixtral
 
 def describe_scene(frame):
 

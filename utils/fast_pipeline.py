@@ -2,8 +2,8 @@ import cv2
 import torch
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
-from models.object_detector import detect_objects
-from models.vision_model import ask_pixtral
+from ..models.object_detector import detect_objects
+from ..models.vision_model import ask_pixtral
 import time
 
 class FastVisionPipeline:

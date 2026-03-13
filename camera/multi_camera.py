@@ -1,8 +1,8 @@
 import cv2
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
-from camera.frame_processor import process_frame
-from config import FRAME_SKIP, MAX_CAMERAS
+from .frame_processor import process_frame
+from ..config import FRAME_SKIP, MAX_CAMERAS
 import threading
 import time
 
