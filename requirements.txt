@@ -1,0 +1,15 @@
+unsloth
+transformers
+accelerate
+bitsandbytes
+opencv-python
+pillow
+ultralytics
+pyttsx3
+fastapi
+uvicorn
+face-recognition
+numpy
+torch
+scipy
+twilio
